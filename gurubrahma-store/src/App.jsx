@@ -22,9 +22,9 @@ function App() {
                 <Link to="/stats" className="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium">
                   Statistics
                 </Link>
-                <Link to="/admin" className="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium">
+                {/* <Link to="/admin" className="text-gray-700 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium">
                   Admin
-                </Link>
+                </Link> */}
               </div>
             </div>
           </div>
